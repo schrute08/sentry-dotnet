@@ -21,6 +21,8 @@ public static class MauiProgram
                 // predictable crash envelopes only
                 options.SendClientReports = false;
                 options.AutoSessionTracking = false;
+                options.FlushTimeout = TimeSpan.FromSeconds(10);
+                options.ShutdownTimeout = TimeSpan.FromSeconds(10);
 
                 options.SetBeforeBreadcrumb((breadcrumb, hint) =>
                 {
